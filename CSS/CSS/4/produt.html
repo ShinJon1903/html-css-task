@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+• Short description
+• Price
+• A link saying “Buy Now”
+3. Use display: inline-block to show multiple boxes in one row.
+4. Style each box with:
+• Border and background color
+• Padding inside each box
+• Margin between boxes
+5. Add an outline effect that appears when hovering over the box (outline and outlineoffset).
+6. Use text-align: center to align content inside boxes.*/
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+
+        }
+        .product-box:hover {
+            outline: 2px solid #007BFF;
+            outline-offset: 5px;
+        }
+        
+
+
+
+
+    </style>
+</head>
+<body>
+    
+    <div class="product-box" style="display: inline-block; border: 1px solid #ccc; background-color: #f9f9f9; padding: 20px; margin: 10px; text-align: center; width: 200px;">
+        <img src="laptop.jpg" alt="Laptop" style="width: 100px; height: auto;">
+        <h3>Laptop</h3>
+        <p>High performance laptop for all your needs.</p>
+        <p><strong>$999.99</strong></p>
+        <a href="#">Buy Now</a>
+    </div>
+
+    <div class="product-box" style="display: inline-block; border: 1px solid #ccc; background-color: #f9f9f9; padding: 20px; margin: 10px; text-align: center; width: 200px;">
+        <img src="earbuds.jpg" alt="Headphones" style="width: 100px; height: auto;">
+        <h3>Headphones</h3>
+        <p>Experience high-quality sound with these headphones.</p>
+        <p><strong>$199.99</strong></p>
+        <a href="#">Buy Now</a>
+    </div>
+
+    <div class="product-box" style="display: inline-block; border: 1px solid #ccc; background-color: #f9f9f9; padding: 20px; margin: 10px; text-align: center; width: 200px;">
+        <img src="watch.jpg" alt="Smartwatch" style="width: 100px; height: auto;">
+        <h3>Smartwatch</h3>
+        <p>Stay connected with this stylish smartwatch.</p>
+        <p><strong>$299.99</strong></p>
+        <a href="#">Buy Now</a>
+    </div>
+
+    
+</body>
+</html>

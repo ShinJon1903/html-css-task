@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*Scenario:
+You’re building a News Portal Layout with a sidebar for categories, main content area for
+articles, and a right panel for advertisements. Each section should align horizontally and
+maintain structure across screen widths.
+Steps:
+1. Create three boxes: Sidebar, Main Content, and Advertisement.
+2. Use display: inline-block to position them side by side.
+3. Assign different widths (e.g., 20%, 60%, 20%) and background colors.
+4. Add padding, borders, and margins for spacing.
+5. Ensure boxes align properly without wrapping to the next line.
+6. Add a heading and some text inside each section.*/
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .sidebar, .maincontent, .advertisement {
+            display: inline-block;
+            vertical-align: top;
+            padding: 15px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        .sidebar {
+            width: 20%;
+            background-color: #f0f8ff;
+            margin-right: 2%;
+        }
+        .maincontent {
+            width: 56%;
+            background-color: #fffacd;
+            margin-right: 2%;
+        }
+        .advertisement {
+
+            width: 20%;
+            background-color: #ffe4e1;
+           
+        }
+
+        </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Sidebar</h2>
+        <p>Categories and links go here.</p>
+    </div>
+
+    <div class="maincontent">
+        <h2>Main Content</h2>
+        <p>Articles and main content go here.</p>
+    </div>
+
+    <div class="advertisement">
+        <h2>Advertisement</h2>
+        <p>Ads and promotions go here.</p>
+    </div>
+
+</body>
+</html>

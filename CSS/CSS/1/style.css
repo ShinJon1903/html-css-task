@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+}
+.profile {
+    background-color: #e2e2e2;
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
+}
+.student-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+.profile h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.profile p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+footer {
+    background-color: #35424a;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}  
+ 
