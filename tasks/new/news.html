@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Scenario:
+You have been hired by a new digital media company, DailyFlash, to design their news website’s
+homepage and its category pages. The company wants a professional, multi-page layout that is
+easy to navigate and visually organized. The homepage (index.html) should showcase the three
+latest news stories in different categories — for example, “World Leaders Meet for Climate
+Summit,” “National Team Wins Championship,” and “New Smartphone Sets Record Sales.” A
+sidebar should display Top Headlines, giving visitors a quick glance at trending stories, and an
+advertisement space for sponsors. The footer must look uniform across all pages, showing
+copyright, social links, and company credits. Your task is to ensure the entire website looks
+consistent, properly structured with semantic HTML tags, and all links work correctly across the
+3 pages.
+
+General Requirements:
+• Create a multi-page website with at least 3 HTML pages:
+1. index.html – Homepage (main news page)
+2. world.html – World News section
+3. sports.html – Sports section
+• Each page must share a consistent layout and navigation bar.
+Steps:
+1. Header Section (<header>)
+• Include the site name: DailyFlash inside a heading tag (e.g., <h1>).
+• Add a slogan or tagline under the site name (e.g., “Your Source for Instant News”).
+• Optionally, include a small logo image on the left side of the title.
+2. Navigation Bar (<nav>): Create a navigation menu with the following links:
+• Home
+• World
+• Sports
+• Tech
+• Lifestyle
+• Contact
+▪ Use an unordered list (<ul>) for navigation links.
+▪ Highlight the current page (e.g., make “Home” bold or visually distinct).
+▪ All navigation links should correctly point to their respective pages (use relative links).
+3. Main Content Area (<main>)
+• Include three recent news articles using <article> elements.
+• Each <article> must contain:
+❖ A headline inside <h2>.
+❖ A publication date (<small> or <time> tag).
+❖ A thumbnail image representing the article.
+❖ A summary paragraph (3–4 sentences).
+❖ A “Read More” link pointing to a detailed page (optional).
+• Use a horizontal rule (<hr>) to separate articles.
+4. Sidebar Section (<aside>)
+• Title the sidebar as Top Headlines.
+• Use a list (<ul> or <ol>) to show 5 short headline links.
+• Add a small “Trending” or “Editor’s Pick” area below it with 1–2 highlighted
+headlines.
+• Include one small advertisement box or promotional message using a <div>.
+5. Footer Section (<footer>)
+• Copyright notice (© 2025 DailyFlash)
+• Social media links (use dummy URLs or #):
+❖ Facebook
+❖ X (Twitter)
+❖ Instagram
+❖ LinkedIn
+• A small note: “All Rights Reserved.”
+6. Metadata (<head> Section):
+• Add appropriate meta tags:
+❖ <meta charset="UTF-8">
+❖ <meta name="author" content="Your Name">
+❖ <meta name="description" content="DailyFlash - Breaking news and
+trending stories from around the world.">
+• Add a <title> tag that reflects the page content (e.g., “DailyFlash | Home”).
+7. Page Navigation
+• All links in the navigation bar must allow the user to move between pages without
+dead links.
+• Example: clicking “World” opens world.html, “Sports” opens sports.html.
+8. Design Enhancements (Optional but Recommended)
+• Use <section> elements to group related articles.
+• Add an anchor link at the bottom to go “Back to Top”.-->
+ <header>
+        <h1>DailyFlash</h1>
+        <p>Your Source for Instant News</p>
+        <nav>
+            <ul>
+                <li><a href="index.html"><strong>Home</strong></a></li>
+                <li><a href="world.html">World</a></li>
+                <li><a href="sports.html">Sports</a></li>
+                <li><a href="tech.html">Tech</a></li>
+                <li><a href="lifestyle.html">Lifestyle</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+ </header>
+ <main>
+    <article>
+        <h2>World Leaders Meet for Climate Summit</h2>
+        <time datetime="2024-06-15">June 15, 2024</time>
+        <img src="climate_summit.jpg" alt="World Leaders at Climate Summit" width="200">
+        <p>In a historic gathering, world leaders convened to discuss urgent climate action. The summit focused on reducing carbon emissions and promoting sustainable development. Key agreements were made to support renewable energy initiatives globally.</p>
+        <a href="world.html">Read More</a>
+    </article>
+    <hr>
+    <article>
+        <h2>National Team Wins Championship</h2>
+        <time datetime="2024-06-14">June 14, 2024</time>
+        <img src="championship_win.jpg" alt="National Team Celebrating Victory" width="200">
+        <p>The national team clinched the championship title in a thrilling final match. Fans erupted in celebration as the team secured their victory with a last-minute goal. This win marks their first championship in over a decade.</p>
+        <a href="sports.html">Read More</a>
+    </article>
+    <hr>
+    <article>
+        <h2>New Smartphone Sets Record Sales</h2>
+        <time datetime="2024-06-13">June 13, 2024</time>
+        <img src="smartphone_sales.jpg" alt="New Smartphone Model" width="200">
+        <p>The latest smartphone model has shattered sales records within its first week of release. Featuring cutting-edge technology and innovative design, it has quickly become a favorite among consumers worldwide.</p>
+        <a href="tech.html">Read More</a>
+    </article>
+    <hr>
+    <article>
+        <h2>Healthy Living: Tips from Experts</h2>
+        <time datetime="2024-06-12">June 12, 2024</time>
+        <img src="healthy_living.jpg" alt="Healthy Living Tips" width="200">
+        <p>Experts share valuable tips on maintaining a healthy lifestyle, including balanced nutrition, regular exercise, and mental well-being practices. These insights aim to help individuals achieve overall wellness.</p>
+        <a href="lifestyle.html">Read More</a>
+    </article>
+    <hr>
+    <a href="#top">Back to Top</a>
+    </main>
+
+    <aside>
+        <h3>Top Headlines</h3>
+        <ul>
+            <li><a href="world.html">Global Markets Rally Amid Economic Optimism</a></li>
+            <li><a href="sports.html">Star Athlete Announces Retirement</a></li>
+            <li><a href="tech.html">Breakthrough in AI Technology Unveiled</a></li>
+            <li><a href="lifestyle.html">Healthy Living: Tips from Experts</a></li>
+            <li><a href="world.html">New Trade Agreements Signed</a></li>
+        </ul>
+        <div>
+            <h4>Editor's Pick</h4>
+            <p><a href="world.html">In-Depth: The Future of Renewable Energy</a></p>
+        </div>
+        <div style="border: 1px solid #000; padding: 10px; margin-top: 10px;">
+            <h4>Advertisement</h4>
+            <p>Subscribe to DailyFlash Premium for exclusive content!</p>
+        </div>
+    </aside>
+    <footer>
+        <p>© 2025 DailyFlash</p>
+        <p>
+            <a href="#f">Facebook</a> |
+            <a href="#t">X (Twitter)</a> |
+            <a href="#i">Instagram</a> |
+            <a href="#l">LinkedIn</a>
+        </p>
+        <p>All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
